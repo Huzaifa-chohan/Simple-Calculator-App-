@@ -42,3 +42,12 @@ Huzaifa khawar chohan
 **Huzaifa Khawar Chohan**
 
 Android Development Learner | Kotlin | Android Studio
+## 📱 Application Preview
+
+![Calculator UI](calculator-ui.png)
+
+## 💻 Source Code
+
+![Kotlin Code 1](calculator-kotlin-1.png)
+
+![Kotlin Code 2](calculator-kotlin-2.png)
